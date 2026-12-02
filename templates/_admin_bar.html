@@ -1,0 +1,12 @@
+{% load static %}<header class="admin-bar">
+  <div class="admin-bar__left">
+    <a class="brand" href="{% url 'dashboard' %}" aria-label="CORA, ir al panel">
+      <img class="brand__mark" src="{% static 'cora/brand/cora-mark.png' %}" alt="" width="32" height="28">
+      <span><span class="brand__word">CORA</span><span class="brand__tag">Administración</span></span>
+    </a>
+  </div>
+  <a class="back-link" href="{% url 'dashboard' %}">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+    Volver al panel
+  </a>
+</header>
